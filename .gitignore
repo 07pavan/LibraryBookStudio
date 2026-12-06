@@ -1,0 +1,10 @@
+# Compiled output (regenerated on every build)
+bin/
+obj/
+
+# Saved library data (local data, not source code)
+library_data.json
+
+# Visual Studio / VS Code settings
+.vs/
+.vscode/
